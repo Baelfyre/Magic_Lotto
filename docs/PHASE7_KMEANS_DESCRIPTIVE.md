@@ -15,7 +15,7 @@ Inspect whether unordered 6/42 training draws form visually interpretable groups
 
 ## Method
 
-An unordered six-number draw becomes a 42-element binary vector containing exactly six ones. Applying K-means to the raw sorted six integers would introduce misleading positional distances, so we instead use number membership. K-means minimizes Euclidean within-cluster sum of squares in indicator space.
+An unordered six-number draw becomes a 42-element binary vector containing exactly six ones. Applying K-means to the raw sorted six integers would introduce misleading positional distances, so the analysis uses number membership. K-means minimizes Euclidean within-cluster sum of squares in indicator space.
 
 A fixed `k=6`, `random_state=162`, and `n_init=5` define the inferential reference comparison. The elbow chart from k=2 to k=8 is descriptive only; its shape does not constitute selection evidence. PCA is used only for a two-dimensional illustration.
 
