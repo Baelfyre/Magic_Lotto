@@ -57,3 +57,7 @@ magic-lotto-phase7 --null-replicates 100 --seed 162
 This runs a **historical pattern study**, not a winning-number prediction service. For setup and notebook instructions, see the [execution guide](docs/architecture/NOTEBOOK_EXECUTION_GUIDE.md).
 
 No tested method has demonstrated a reliable way to predict winning tickets. Later draw results remain separate from the data used to develop the methods. The [full research guide](docs/research/README.md) explains the official research status and safeguards.
+
+## Use the Generator
+
+For a runnable example that returns random 6/42 lines as JSON, see the [G0 integration harness](docs/architecture/G0_INTEGRATION_HARNESS.md). It uses the existing generator and does not predict winning numbers.
