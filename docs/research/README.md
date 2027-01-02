@@ -58,6 +58,7 @@ The following work is represented by checked-in datasets, code, notebooks or rep
 | Model-readiness review | Do statistical results justify predictive claims? | [Phase 6B semantic review](../../reports/phase6b_model_semantic_review.md), [notebook](../../notebooks/lotto_phase6b_model_semantic_review.ipynb) |
 | Unsupervised clustering | Are K-means clusters more compact than clusters of fair-random tickets? | [Phase 7 note](../PHASE7_KMEANS_DESCRIPTIVE.md), [notebook](../../notebooks/lotto_phase7_kmeans_descriptive.ipynb) |
 | Generator mathematics | How can an unbiased random 6/42 generator be specified exactly? | [Phase 8A G0 mathematical core](../phase8/implementation/8A_MATHEMATICAL_CORE.md), [fair probability code](../../src/magic_lotto/research/fair_probability.py) |
+| Frequency and parity combinations | Do 3-odd/3-even results have an unusual mix of earlier frequent and less-frequent numbers, and does the odd/even range ratio help in a backtest? | [Exploratory study and results](../../reports/frequency_parity_combination_study.md), [frequency/parity script](../../scripts/frequency_parity_study.py), [range-ratio backtest](../../scripts/parity_range_backtest.py), with no convincing predictive signal in the explored results |
 
 The version-controlled verdict is **`STOP_NO_REPRODUCIBLE_PREDICTIVE_SIGNAL`**. Phase 5R identified small training-period associations without established full-combination predictive gains. Phase 6B records **`NO_TESTED_MODEL_READY`**. Phase 7 explicitly treats clustering as descriptive.
 
